@@ -1,0 +1,1524 @@
+Package: adguardhome
+Version: 1.0.3-r1
+Depends: ca-bundle, libc
+Provides: adguardhome-any
+Source: feeds/packages/net/adguardhome
+License: GPL-3.0-only
+Section: net
+URL: https://github.com/AdguardTeam/AdGuardHome
+CPE-ID: cpe:/a:adguard:adguardhome
+Maintainer: George Sapkin <george@sapk.in>
+Architecture: aarch64_cortex-a53
+Installed-Size: 33749108
+Description: Free and open source, powerful network-wide ads and trackers blocking DNS server.
+
+Package: attendedsysupgrade-common
+Version: 10
+Depends: libc, rpcd, rpcd-mod-rpcsys
+Provides: attendedsysupgrade-common-any
+Source: feeds/packages/utils/attendedsysupgrade-common
+License: GPL-2.0
+Section: utils
+Maintainer: Paul Spooren <mail@aparcar.org>
+Architecture: all
+Installed-Size: 667
+Description: Common files needed for the attendedsysupgrade tool. Manages dependencies and brings settings used by clients. UCI options include defining the URL of a compatible upgrade server, requesting an image even if there’s no new release but new package upgrades are available, offering advanced options like editing packages before a request and displaying additional information, and instructing the client to automatically search for upgrades.
+
+Package: avahi-dbus-daemon
+Version: 0.9_rc5-r1
+Depends: libavahi-dbus-support, libc, libdaemon, libexpat, librt
+Provides: avahi-daemon=0.9_rc5-r1, avahi-dbus-daemon-any
+Source: feeds/packages/libs/avahi
+License: LGPL-2.1-or-later
+Section: net
+URL: https://avahi.org/
+CPE-ID: cpe:/a:avahi:avahi
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 119805
+Description: Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf) implementation (library). It facilitates service discovery on a local network -- this means that you can plug your laptop or computer into a network and instantly be able to view other people who you can chat with, find printers to print to or find files being shared. This kind of technology is already found in MacOS X (branded 'Rendezvous', 'Bonjour' and sometimes 'ZeroConf') and is very convenient. . This package contains an mDNS/DNS-SD daemon.
+
+Package: bash
+Version: 5.3-r5
+Depends: libc, libncurses6, libreadline8
+Provides: bash-any
+Source: feeds/packages/utils/bash
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.gnu.org/software/bash/
+CPE-ID: cpe:/a:gnu:bash
+Maintainer: Wei-Ting Yang <williamatcg@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 1610989
+Description: Bash is an sh-compatible command language interpreter that executes commands read from the standard input or from a file. Bash also incorporates useful features from the Korn and C shells (ksh and csh).
+
+Package: batctl-default
+Version: 2026.4-r1
+Depends: libc, libnl-tiny1, librt
+Provides: batctl, batctl-default-any
+Source: feeds/packages/net/batctl
+License: GPL-2.0-only ISC MIT
+Section: net
+URL: https://www.open-mesh.org/
+Maintainer: Simon Wunderlich <sw@simonwunderlich.de>
+Architecture: aarch64_cortex-a53
+Installed-Size: 142854
+Description: batctl is a more intuitive management utility for B.A.T.M.A.N.-Advanced. It is an easier method for configuring batman-adv and provides some additional tools for debugging as well. This package builds version 2026.4 of the user space utility. Standard subcommands for configuration and online debugging are enabled.
+
+Package: bc
+Version: 1.08.2-r2
+Depends: libc, libncurses6, libreadline8
+Provides: bc-any
+Source: feeds/packages/utils/bc
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.gnu.org/software/bc/
+CPE-ID: cpe:/a:gnu:bc
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 82573
+Description: bc is a language that supports arbitrary precision numbers with interactive execution of statements.
+
+Package: bind-check
+Version: 9.20.31-r1
+Depends: bind-libs=9.20.31-r1, libc
+Provides: bind-check-any
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: net
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 53458
+Description: bind tools (named-checkconf, named-checkzone)
+
+Package: bind-client
+Version: 9.20.31-r1
+Depends: bind-libs=9.20.31-r1, libc
+Provides: bind-client-any
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: net
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 65756
+Description: bind tools (nsupdate)
+
+Package: bind-ddns-confgen
+Version: 9.20.31-r1
+Depends: bind-libs=9.20.31-r1, libc
+Provides: bind-ddns-confgen-any
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: net
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 16431
+Description: bind tools (ddns-confgen, tsig-keygen)
+
+Package: bind-delv
+Version: 9.20.31-r1
+Depends: bind-libs=9.20.31-r1, libc
+Provides: bind-delv-any
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: net
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 52192
+Description: bind tools (delv)
+
+Package: bind-dig
+Version: 9.20.31-r1
+Depends: bind-libs=9.20.31-r1, libc
+Provides: bind-dig-any
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: net
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 139774
+Description: bind tools (dig)
+
+Package: bind-dnssec
+Version: 9.20.31-r1
+Depends: bind-libs=9.20.31-r1, libc
+Provides: bind-dnssec-any
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: net
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 180373
+Description: bind tools (dnssec-keygen, dnssec-settime, dnssec-signzone)
+
+Package: bind-host
+Version: 9.20.31-r1
+Depends: bind-libs=9.20.31-r1, libc
+Provides: bind-host-any
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: net
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 103090
+Description: bind tools (host)
+
+Package: bind-libs
+Version: 9.20.31-r1
+Depends: libc, libnghttp2-14, libopenssl3, libpthread, liburcu, libuv1, zlib
+Provides: bind-libs-any
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: libs
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 3702096
+Description: bind shared libraries
+
+Package: bind-nslookup
+Version: 9.20.31-r1
+Depends: bind-libs=9.20.31-r1, libc
+Provides: bind-nslookup-any
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: net
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 107098
+Description: bind tools (nslookup)
+
+Package: bind-rndc
+Version: 9.20.31-r1
+Depends: bind-libs=9.20.31-r1, libc
+Provides: bind-rndc-any
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: net
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 49202
+Description: bind tools (rndc, rndc-confgen)
+
+Package: bind-server
+Version: 9.20.31-r1
+Depends: bind-libs=9.20.31-r1, bind-rndc=9.20.31-r1, libc, libcap
+Provides: bind-server-any, bind-server-filter-aaaa=9.20.31-r1
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: net
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 537855
+Description: bind DNS server
+
+Package: bind-tools
+Version: 9.20.31-r1
+Depends: bind-check=9.20.31-r1, bind-client=9.20.31-r1, bind-ddns-confgen=9.20.31-r1, bind-delv=9.20.31-r1, bind-dig=9.20.31-r1, bind-dnssec=9.20.31-r1, bind-host=9.20.31-r1, bind-nslookup=9.20.31-r1, bind-rndc=9.20.31-r1, libc
+Provides: bind-tools-any
+Source: feeds/packages/net/bind
+License: MPL-2.0
+Section: net
+URL: https://www.isc.org/software/bind
+CPE-ID: cpe:/a:isc:bind
+Maintainer: Noah Meyerhans <frodo@morgul.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 1
+Description: bind administration tools (all)
+
+Package: cgi-io
+Version: 2026.07.21~31cb3c89-r1
+Depends: libc, libubox20261127, libubus20261123
+Provides: cgi-io-any
+Source: feeds/packages/net/cgi-io
+License: GPL-2.0-or-later
+Section: net
+Maintainer: John Crispin <blogic@openwrt.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20790
+Description: This package contains an cgi utility that is useful for up/downloading files
+
+Package: collectd
+Version: 5.13.2-r2
+Depends: jshn, libc, libltdl7, libpthread, zlib
+Provides: collectd-any
+Source: feeds/packages/utils/collectd
+License: MIT GPL-2.0-or-later
+Section: utils
+URL: https://collectd.org/
+CPE-ID: cpe:/a:collectd:collectd
+Maintainer: Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a53
+Installed-Size: 285619
+Description: collectd is a small daemon which collects system information periodically and provides mechanismns to store the values in a variety of ways.
+
+Package: collectd-mod-cpu
+Version: 5.13.2-r2
+Depends: collectd, libc
+Provides: collectd-mod-cpu-any
+Source: feeds/packages/utils/collectd
+License: MIT GPL-2.0-or-later
+Section: utils
+URL: https://collectd.org/
+CPE-ID: cpe:/a:collectd:collectd
+Maintainer: Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12482
+Description: CPU input plugin
+
+Package: collectd-mod-interface
+Version: 5.13.2-r2
+Depends: collectd, libc
+Provides: collectd-mod-interface-any
+Source: feeds/packages/utils/collectd
+License: MIT GPL-2.0-or-later
+Section: utils
+URL: https://collectd.org/
+CPE-ID: cpe:/a:collectd:collectd
+Maintainer: Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a53
+Installed-Size: 8373
+Description: network interfaces input plugin
+
+Package: collectd-mod-iwinfo
+Version: 5.13.2-r2
+Depends: collectd, libc, libiwinfo20230701
+Provides: collectd-mod-iwinfo-any
+Source: feeds/packages/utils/collectd
+License: MIT GPL-2.0-or-later
+Section: utils
+URL: https://collectd.org/
+CPE-ID: cpe:/a:collectd:collectd
+Maintainer: Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a53
+Installed-Size: 8351
+Description: libiwinfo wireless statistics plugin
+
+Package: collectd-mod-load
+Version: 5.13.2-r2
+Depends: collectd, libc
+Provides: collectd-mod-load-any
+Source: feeds/packages/utils/collectd
+License: MIT GPL-2.0-or-later
+Section: utils
+URL: https://collectd.org/
+CPE-ID: cpe:/a:collectd:collectd
+Maintainer: Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a53
+Installed-Size: 8269
+Description: system load input plugin
+
+Package: collectd-mod-memory
+Version: 5.13.2-r2
+Depends: collectd, libc
+Provides: collectd-mod-memory-any
+Source: feeds/packages/utils/collectd
+License: MIT GPL-2.0-or-later
+Section: utils
+URL: https://collectd.org/
+CPE-ID: cpe:/a:collectd:collectd
+Maintainer: Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a53
+Installed-Size: 8327
+Description: physical memory usage input plugin
+
+Package: collectd-mod-network
+Version: 5.13.2-r2
+Depends: collectd, libc
+Provides: collectd-mod-network-any
+Source: feeds/packages/utils/collectd
+License: MIT GPL-2.0-or-later
+Section: utils
+URL: https://collectd.org/
+CPE-ID: cpe:/a:collectd:collectd
+Maintainer: Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a53
+Installed-Size: 36947
+Description: network input/output plugin
+
+Package: collectd-mod-rrdtool
+Version: 5.13.2-r2
+Depends: collectd, libc, librrd1
+Provides: collectd-mod-rrdtool-any
+Source: feeds/packages/utils/collectd
+License: MIT GPL-2.0-or-later
+Section: utils
+URL: https://collectd.org/
+CPE-ID: cpe:/a:collectd:collectd
+Maintainer: Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a53
+Installed-Size: 29136
+Description: RRDtool output plugin
+
+Package: collectd-mod-thermal
+Version: 5.13.2-r2
+Depends: collectd, libc
+Provides: collectd-mod-thermal-any
+Source: feeds/packages/utils/collectd
+License: MIT GPL-2.0-or-later
+Section: utils
+URL: https://collectd.org/
+CPE-ID: cpe:/a:collectd:collectd
+Maintainer: Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a53
+Installed-Size: 12454
+Description: system temperatures input plugin
+
+Package: coreutils
+Version: 9.12-r1
+Depends: libc
+Provides: coreutils-any
+Source: feeds/packages/utils/coreutils
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.gnu.org/software/coreutils/
+CPE-ID: cpe:/a:gnu:coreutils
+Architecture: aarch64_cortex-a53
+Installed-Size: 1
+Description: Full versions of standard GNU utilities. If an equivalent Busybox applet is available, you should consider compiling that instead as Busybox applets are usually smaller, at the expense of reduced functionality.
+
+Package: coreutils-base64
+Version: 9.12-r1
+Depends: coreutils, libc
+Provides: coreutils-base64-any
+Source: feeds/packages/utils/coreutils
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.gnu.org/software/coreutils/
+CPE-ID: cpe:/a:gnu:coreutils
+Architecture: aarch64_cortex-a53
+Installed-Size: 57692
+Description: Full version of standard GNU base64 utility.
+
+Package: coreutils-sort
+Version: 9.12-r1
+Depends: coreutils, libc, libpthread
+Provides: coreutils-sort-any
+Source: feeds/packages/utils/coreutils
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.gnu.org/software/coreutils/
+CPE-ID: cpe:/a:gnu:coreutils
+Architecture: aarch64_cortex-a53
+Installed-Size: 131651
+Description: Full version of standard GNU sort utility.
+
+Package: curl
+Version: 8.24.0-r1
+Depends: libc, libcurl4
+Provides: curl-any
+Source: feeds/packages/net/curl
+License: MIT
+Section: net
+URL: https://curl.se/
+CPE-ID: cpe:/a:haxx:libcurl
+Architecture: aarch64_cortex-a53
+Installed-Size: 180308
+Description: A client-side URL transfer utility
+
+Package: dbus
+Version: 1.16.6-r1
+Depends: libc, libdbus, libexpat
+Provides: dbus-any
+Source: feeds/packages/utils/dbus
+License: AFL-2.1
+Section: utils
+URL: https://dbus.freedesktop.org/
+CPE-ID: cpe:/a:freedesktop:dbus
+Maintainer: Robert Marko <robimarko@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 273937
+Description: Simple interprocess messaging system (daemon)
+
+Package: gawk
+Version: 5.4.2-r1
+Depends: libc, libncursesw6, libreadline8
+Provides: gawk-any
+Source: feeds/packages/utils/gawk
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.gnu.org/software/gawk/
+CPE-ID: cpe:/a:fossies:gawk
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 1315502
+Description: GNU awk
+
+Package: gpiod-tools
+Version: 2.1.3-r2
+Depends: libc, libgpiod
+Provides: gpiod-tools-any
+Source: feeds/packages/libs/libgpiod
+License: LGPL-2.1-or-later
+Section: utils
+Maintainer: Michael Heimpold <mhei@heimpold.de>
+Architecture: aarch64_cortex-a53
+Installed-Size: 110713
+Description: Tools for interacting with the linux GPIO character device (gpiod stands for GPIO device).
+
+Package: grep
+Version: 3.12-r2
+Depends: libc, libpcre2
+Provides: grep-any
+Source: feeds/packages/utils/grep
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.gnu.org/software/grep/
+CPE-ID: cpe:/a:gnu:grep
+Maintainer: Julen Landa Alustiza <julen@zokormazo.info>
+Architecture: aarch64_cortex-a53
+Installed-Size: 225903
+Description: The grep command searches one or more input files for lines containing a match to a specified pattern. By default, grep prints the matching lines.
+
+Package: htop
+Version: 3.5.3-r1
+Depends: libc, libncurses6
+Provides: htop-any
+Source: feeds/packages/admin/htop
+License: GPL-2.0-or-later
+Section: admin
+URL: https://hisham.hm/htop/
+CPE-ID: cpe:/a:htop:htop
+Maintainer: Etienne CHAMPETIER <champetier.etienne@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 390110
+Description: Htop is an ncursed-based process viewer similar to top, but it allows to scroll the list vertically and horizontally to see all processes and their full command lines.
+
+Package: irqbalance
+Version: 1.9.5-r1
+Depends: libc
+Provides: irqbalance-any
+Source: feeds/packages/utils/irqbalance
+License: GPL-2.0-or-later
+Section: utils
+URL: https://github.com/Irqbalance/irqbalance
+Maintainer: Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a53
+Installed-Size: 154580
+Description: The purpose of irqbalance is to distribute hardware interrupts across processors/cores on a multiprocessor/multicore system in order to increase performance.
+
+Package: jq
+Version: 1.8.2-r1
+Depends: libc
+Provides: jq-any
+Source: feeds/packages/utils/jq
+License: MIT
+Section: utils
+URL: https://jqlang.github.io/jq/
+CPE-ID: cpe:/a:jqlang:jq
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 368797
+Description: Lightweight and flexible command-line JSON processor. This package was compiled without ONIGURUMA regex library. match/test/sub and related functions are not available.
+
+Package: libavahi-dbus-support
+Version: 0.9_rc5-r1
+Depends: dbus, libc
+Provides: libavahi=0.9_rc5-r1, libavahi-dbus-support-any
+Source: feeds/packages/libs/avahi
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://avahi.org/
+CPE-ID: cpe:/a:avahi:avahi
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 218964
+Description: Avahi is an mDNS/DNS-SD (aka RendezVous/Bonjour/ZeroConf) implementation (library). It facilitates service discovery on a local network -- this means that you can plug your laptop or computer into a network and instantly be able to view other people who you can chat with, find printers to print to or find files being shared. This kind of technology is already found in MacOS X (branded 'Rendezvous', 'Bonjour' and sometimes 'ZeroConf') and is very convenient. . The libavahi package contains the mDNS/DNS-SD shared libraries, used by other programs. Specifically, it provides libavahi-core and libavahi-common libraries. . The libavahi-dbus-support package enables D-Bus support in avahi, needed to support the libavahi-client library and avahi-utils. . Selecting this package modifies the build configuration so that avahi packages are built with support for D-BUS enabled; it does not generate a separate binary of its own. It also automatically adds the D-Bus package to the build. libavahi-dbus-support is selected automatically if you select libavahi-client or avahi-utils.
+
+Package: libcap-ng
+Version: 0.8.4-r2
+Depends: libc
+Provides: libcap-ng-any
+Source: feeds/packages/libs/libcap-ng
+License: GPL-2.0-or-later LGPL-2.1-or-later
+Section: libs
+URL: https://people.redhat.com/sgrubb/libcap-ng/index.html
+CPE-ID: cpe:/a:libcap-ng_project:libcap-ng
+Maintainer: Lucian CRISTIAN <lucian.cristian@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 20556
+Description: POSIX capabilities library library
+
+Package: libcurl4
+Version: 8.24.0-r1
+Depends: ca-bundle, libc, libnghttp2-14, libopenssl3
+Provides: libcurl, libcurl-any
+Source: feeds/packages/net/curl
+License: MIT
+Section: libs
+URL: https://curl.se/
+ABIVersion: 4
+CPE-ID: cpe:/a:haxx:libcurl
+Architecture: aarch64_cortex-a53
+Installed-Size: 641115
+Description: A client-side URL transfer library
+
+Package: libdaemon
+Version: 0.14-r5
+Depends: libc
+Provides: libdaemon-any
+Source: feeds/packages/libs/libdaemon
+Section: libs
+URL: https://0pointer.de/lennart/projects/libdaemon/
+CPE-ID: cpe:/a:libdaemon_project:libdaemon
+Maintainer: Ted Hess <thess@kitschensync.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 28757
+Description: libdaemon is a lightweight C library that eases the writing of UNIX daemons. It consists of the following parts: - A wrapper around fork() which does the correct daemonization procedure of a process - A wrapper around syslog() for simpler and compatible log output to Syslog or STDERR - An API for writing PID files - An API for serializing UNIX signals into a pipe for usage with select() or poll() - An API for running subprocesses with STDOUT and STDERR redirected to syslog APIs like these are used in most daemon software available. It is not that simple to get it done right and code duplication is not a goal.
+
+Package: libdbus
+Version: 1.16.6-r1
+Depends: libc, libpthread
+Provides: libdbus-any
+Source: feeds/packages/utils/dbus
+License: AFL-2.1
+Section: utils
+URL: https://dbus.freedesktop.org/
+CPE-ID: cpe:/a:freedesktop:dbus
+Maintainer: Robert Marko <robimarko@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 319729
+Description: Simple interprocess messaging system (library)
+
+Package: libexpat
+Version: 2.11.0-r1
+Depends: libc
+Provides: libexpat-any
+Source: feeds/packages/libs/expat
+License: MIT
+Section: libs
+URL: https://libexpat.github.io/
+CPE-ID: cpe:/a:libexpat_project:libexpat
+Architecture: aarch64_cortex-a53
+Installed-Size: 143414
+Description: A fast, non-validating, stream-oriented XML parsing library.
+
+Package: libgdbm
+Version: 1.25-r1
+Depends: libc
+Provides: libgdbm-any
+Source: feeds/packages/libs/gdbm
+License: GPL-3.0-or-later
+Section: libs
+URL: https://www.gnu.org/software/gdbm/
+Maintainer: Marcel Denia <naoir@gmx.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 86261
+Description: GNU database manager library GNU dbm is a set of database routines that use extendible hashing and works similar to the standard UNIX dbm routines.
+
+Package: libgpiod
+Version: 2.1.3-r2
+Depends: libc
+Provides: libgpiod-any
+Source: feeds/packages/libs/libgpiod
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git
+Maintainer: Michael Heimpold <mhei@heimpold.de>
+Architecture: aarch64_cortex-a53
+Installed-Size: 36916
+Description: C library for interacting with the linux GPIO character device (gpiod stands for GPIO device).
+
+Package: liblua5.4-5.4
+Version: 5.4.7-r3
+Depends: libc
+Provides: liblua5.4, liblua5.4-any
+Source: feeds/packages/lang/lua/lua5.4
+License: MIT
+Section: libs
+URL: https://www.lua.org/
+ABIVersion: -5.4
+CPE-ID: cpe:/a:lua:lua
+Maintainer: Christian Marangi <ansuelsmth@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 327783
+Description: Lua is a powerful, efficient, lightweight, embeddable scripting language. It supports procedural programming, object-oriented programming, functional programming, data-driven programming, and data description. This package contains the Lua shared libraries, needed by other programs.
+
+Package: liblz4-1
+Version: 1.11.1-r1
+Depends: libc
+Provides: liblz4, liblz4-any
+Source: feeds/packages/libs/liblz4
+License: BSD-2-Clause
+Section: libs
+URL: https://www.lz4.org/
+ABIVersion: -1
+CPE-ID: cpe:/a:lz4_project:lz4
+Maintainer: Darik Horn <dajhorn@vanadac.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 147506
+Description: LZ4 is a compression codec that features a very fast encoder and an even faster decoder. This package provides the liblz4 shared library.
+
+Package: liblzma
+Version: 5.8.5-r1
+Depends: libc, libpthread
+Provides: liblzma-any
+Source: feeds/packages/utils/xz
+License: LGPL-2.1-or-later 0BSD
+Section: libs
+URL: https://tukaani.org/xz
+CPE-ID: cpe:/a:tukaani:xz
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 196659
+Description: liblzma library from XZ Utils
+
+Package: liblzo2
+Version: 2.10-r5
+Depends: libc
+Provides: liblzo, liblzo-any
+Source: feeds/packages/libs/lzo
+License: GPL-2.0-or-later
+Section: libs
+URL: https://www.oberhumer.com/opensource/lzo/
+ABIVersion: 2
+CPE-ID: cpe:/a:oberhumer:lzo
+Architecture: aarch64_cortex-a53
+Installed-Size: 127027
+Description: LZO is a data compression library which is suitable for data de-/compression in real-time. This means it favours speed over compression ratio.
+
+Package: libnatpmp1
+Version: 20230423-r2
+Depends: libc
+Provides: libnatpmp, libnatpmp-any
+Source: feeds/packages/libs/libnatpmp
+License: BSD-3-Clause
+Section: libs
+URL: https://miniupnp.tuxfamily.org/libnatpmp.html
+ABIVersion: 1
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 8249
+Description: libnatpmp is an attempt to make a portable and fully compliant implementation of the protocol for the client side. It is based on non blocking sockets and all calls of the API are asynchronous. It is therefore very easy to integrate the NAT-PMP code to any event driven code. This package contains the shared library.
+
+Package: libnghttp2-14
+Version: 1.70.0-r1
+Depends: libc
+Provides: libnghttp2, libnghttp2-any
+Source: feeds/packages/libs/nghttp2
+License: MIT
+Section: libs
+ABIVersion: -14
+CPE-ID: cpe:/a:nghttp2:nghttp2
+Maintainer: Hans Dedecker <dedeckeh@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 151676
+Description: HTTP/2 C Library
+
+Package: libopenldap
+Version: 2.6.16-r1
+Depends: libc, libopenssl3, libpthread, libsasl2, libuuid1
+Provides: libopenldap-any
+Source: feeds/packages/libs/openldap
+License: OLDAP-2.8
+Section: net
+URL: https://www.openldap.org/
+CPE-ID: cpe:/a:openldap:openldap
+Maintainer: W. Michael Petullo <mike@flyn.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 472673
+Description: OpenLDAP Software is an open source implementation of the Lightweight Directory Access Protocol (LDAP). This package contains the shared LDAP client libraries, needed by other programs.
+
+Package: libpython3-3.14
+Version: 3.14.11-r1
+Depends: libc, libpthread
+Provides: libpython3, libpython3-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+ABIVersion: -3.14
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 7448649
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains only core Python library.
+
+Package: libqrencode
+Version: 4.1.1-r2
+Depends: libc
+Provides: libqrencode-any
+Source: feeds/packages/libs/qrencode
+License: LGPL-2.1-or-later
+Section: libs
+URL: https://fukuchi.org/works/qrencode/
+CPE-ID: cpe:/a:qrencode_project:qrencode
+Maintainer: Jonathan Bennett <JBennett@incomsystems.biz>
+Architecture: aarch64_cortex-a53
+Installed-Size: 45138
+Description: Libqrencode is a C library for encoding data in a QR Code symbol, a kind of 2D symbology that can be scanned by handy terminals such as a mobile phone with CCD. The capacity of QR Code is up to 7000 digits or 4000 characters, and is highly robust.
+
+Package: librrd1
+Version: 1.0.50-r7
+Depends: libc, zlib
+Provides: librrd1-any
+Source: feeds/packages/utils/rrdtool1
+License: GPL-2.0-or-later
+Section: libs
+URL: https://oss.oetiker.ch/rrdtool/
+CPE-ID: cpe:/a:rrdtool_project:rrdtool
+Architecture: aarch64_cortex-a53
+Installed-Size: 621419
+Description: RRD is the Acronym for Round Robin Database. RRD is a system to store and display time-series data (i.e. network bandwidth, machine-room temperature, server load average). It stores the data in a very compact way that will not expand over time, and it presents useful graphs by processing the data to enforce a certain data density. It can be used either via simple wrapper scripts (from shell or Perl) or via frontends that poll network devices and put friendly user interface on it. This is version 1.0.x with cgilib-0.4, gd1.3 and libpng-1.0.9 linked into librrd.so. The library is much smaller compared to the 1.2.x version with separate dynamic linked libraries. This package contains a shared library, used by other programs.
+
+Package: libsasl2
+Version: 2.1.28-r5
+Depends: libc, libopenssl3
+Provides: libsasl2-any
+Source: feeds/packages/libs/cyrus-sasl
+License: BSD-Attribution-HPND-disclaimer
+Section: libs
+URL: https://github.com/cyrusimap/cyrus-sasl
+CPE-ID: cpe:/a:cmu:cyrus-sasl
+Maintainer: W. Michael Petullo <mike@flyn.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 261137
+Description: A general purpose authentication library (libraries)
+
+Package: libsqlite3-0
+Version: 3.55.0-r1
+Depends: libc, libpthread, zlib
+Provides: libsqlite3, libsqlite3-any
+Source: feeds/packages/libs/sqlite3
+License: blessing
+Section: libs
+URL: https://www.sqlite.org/
+ABIVersion: -0
+CPE-ID: cpe:/a:sqlite:sqlite
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 1528346
+Description: SQLite is a small C library that implements a self-contained, embeddable, zero-configuration SQL database engine. This package contains the SQLite (v3.x) shared library, used by other programs.
+
+Package: libssh2-1
+Version: 1.11.1-r1
+Depends: libc, libopenssl3, zlib
+Provides: libssh2, libssh2-any
+Source: feeds/packages/libs/libssh2
+License: BSD-3-Clause
+Section: libs
+URL: https://www.libssh2.org/
+ABIVersion: -1
+CPE-ID: cpe:/a:libssh2:libssh2
+Maintainer: Jiri Slachta <jiri@slachta.eu>
+Architecture: aarch64_cortex-a53
+Installed-Size: 303691
+Description: libssh2 is a client-side C library implementing the SSH2 protocol.
+
+Package: libudev-zero
+Version: 1.0.5-r2
+Depends: libc
+Provides: libudev=1.0.5-r2, libudev-zero-any
+Source: feeds/packages/libs/libudev-zero
+License: ISC
+Section: libs
+URL: https://github.com/illiliti/libudev-zero
+Maintainer: Daniel Golle <daniel@makrotopia.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 28756
+Description: Drop-in replacement for libudev
+
+Package: liburcu
+Version: 0.15.6-r1
+Depends: libc, libpthread
+Provides: liburcu-any
+Source: feeds/packages/libs/liburcu
+License: LGPL-2.1-only LGPL-2.1-or-later GPL-2.0-or-later-with-Autoconf-exception-2.0 GPL-2.0-or-later-with-LicenseRef-Autoconf-exception-macro MIT FSFAP LicenseRef-Boehm-GC
+Section: libs
+URL: https://lttng.org/
+Maintainer: Daniel Salzman <daniel.salzman@nic.cz>
+Architecture: aarch64_cortex-a53
+Installed-Size: 259660
+Description: Userspace Read-Copy-Update library.
+
+Package: libuv1
+Version: 1.48.0-r1
+Depends: libc, libpthread, librt
+Provides: libuv, libuv-any
+Source: feeds/packages/libs/libuv
+License: MIT
+Section: libs
+URL: https://libuv.org/
+ABIVersion: 1
+CPE-ID: cpe:/a:libuv:libuv
+Maintainer: Marko Ratkaj <markoratkaj@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 200834
+Description: libuv is a multi-platform support library with a focus on asynchronous I/O. It was primarily developed for use by Node.js, but it's also used by Luvit, Julia, pyuv, and others.
+
+Package: libzstd
+Version: 1.6.0-r1
+Depends: libc
+Provides: libzstd-any
+Source: feeds/packages/utils/zstd
+License: GPL-2.0-or-later
+Section: libs
+URL: https://github.com/facebook/zstd
+CPE-ID: cpe:/a:facebook:zstandard
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 905383
+Description: Zstandard - Fast real-time compression algorithm. This package provides libzstd library.
+
+Package: nano
+Version: 9.4-r2
+Depends: libc, libncurses6
+Provides: nano-any, nano-plus=9.4-r2
+Source: feeds/packages/utils/nano
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.nano-editor.org/
+CPE-ID: cpe:/a:gnu:nano
+Maintainer: Hannu Nyman <hannu.nyman@iki.fi>
+Architecture: aarch64_cortex-a53
+Installed-Size: 335456
+Description: nano - Default features, larger than nano-tiny. (multibuffer, help, nanorc, syntax highlighting (uci, ucode, shell)) Nano set as the default EDITOR in the shell profile. Nano is a small and simple text editor for use on the terminal. (linewise scrolling, no automatic line breaking). Nano is an official GNU package.
+
+Package: nlbwmon
+Version: 2025.06.02~29236be6-r2
+Depends: kmod-nf-conntrack-netlink, libc, libnl-tiny1, libubox20261127, zlib
+Provides: nlbwmon-any
+Source: feeds/packages/net/nlbwmon
+License: ISC
+Section: net
+Architecture: aarch64_cortex-a53
+Installed-Size: 47185
+Description: OpenWrt Traffic Usage Monitor
+
+Package: nmap-full
+Version: 7.993-r2
+Depends: ca-certs, libc, liblua5.4-5.4, libopenssl3, libpcap1, libpcre2, libssh2-1, libstdcpp6, zlib
+Provides: nmap-full-any
+Source: feeds/packages/net/nmap
+License: NPSL-0.95
+Section: net
+URL: https://nmap.org/
+CPE-ID: cpe:/a:nmap:nmap
+Maintainer: Nuno Gonçalves <nunojpg@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 26001869
+Description: Nmap (with OpenSSL and scripting support)
+
+Package: openssh-keygen
+Version: 10.6_p2-r3
+Depends: libc, libopenssl3, zlib
+Provides: openssh-keygen-any
+Source: feeds/packages/net/openssh
+License: BSD-2-Clause BSD-3-Clause ISC
+Section: net
+URL: https://www.openssh.com/
+CPE-ID: cpe:/a:openbsd:openssh
+Maintainer: John Audia <therealgraysky@proton.me>
+Architecture: aarch64_cortex-a53
+Installed-Size: 459065
+Description: OpenSSH keygen.
+
+Package: openssh-moduli
+Version: 10.6_p2-r3
+Depends: libc, openssh-keygen
+Provides: openssh-moduli-any
+Source: feeds/packages/net/openssh
+License: BSD-2-Clause BSD-3-Clause ISC
+Section: net
+URL: https://www.openssh.com/
+CPE-ID: cpe:/a:openbsd:openssh
+Maintainer: John Audia <therealgraysky@proton.me>
+Architecture: aarch64_cortex-a53
+Installed-Size: 673956
+Description: OpenSSH server moduli file.
+
+Package: openssh-sftp-avahi-service
+Version: 10.6_p2-r3
+Depends: avahi-daemon, libc, openssh-sftp-server
+Provides: openssh-sftp-avahi-service-any
+Source: feeds/packages/net/openssh
+License: BSD-2-Clause BSD-3-Clause ISC
+Section: net
+URL: https://www.openssh.com/
+CPE-ID: cpe:/a:openbsd:openssh
+Maintainer: John Audia <therealgraysky@proton.me>
+Architecture: aarch64_cortex-a53
+Installed-Size: 430
+Description: This package contains the service definition for announcing SFTP support via mDNS/DNS-SD.
+
+Package: openssh-sftp-server
+Version: 10.6_p2-r3
+Depends: libc
+Provides: openssh-sftp-server-any
+Source: feeds/packages/net/openssh
+License: BSD-2-Clause BSD-3-Clause ISC
+Section: net
+URL: https://www.openssh.com/
+CPE-ID: cpe:/a:openbsd:openssh
+Maintainer: John Audia <therealgraysky@proton.me>
+Architecture: aarch64_cortex-a53
+Installed-Size: 73799
+Description: OpenSSH SFTP server.
+
+Package: openvpn-easy-rsa
+Version: 3.2.1-r2
+Depends: libc, openssl-util
+Provides: openvpn-easy-rsa-any
+Source: feeds/packages/net/openvpn-easy-rsa
+License: GPL-2.0
+Section: net
+URL: https://openvpn.net/community/
+Maintainer: Luiz Angelo Daros de Luca <luizluca@gmail.com>
+Architecture: all
+Installed-Size: 178030
+Description: CLI utility to build and manage a PKI CA.
+
+Package: openvpn-openssl
+Version: 2.7.10-r1
+Depends: kmod-ovpn-backports, kmod-tun, libc, libcap-ng, liblz4-1, liblzo2, libnl-genl200, libopenssl3
+Provides: openvpn=2.7.10-r1, openvpn-crypto=2.7.10-r1, openvpn-openssl-any
+Source: feeds/packages/net/openvpn
+License: GPL-2.0
+Section: net
+URL: https://openvpn.net/community/
+CPE-ID: cpe:/a:openvpn:openvpn
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 723038
+Description: Open source VPN solution using OpenSSL
+
+Package: pbr
+Version: 1.2.4-r4
+Depends: firewall4, ip-full, jshn, kmod-nft-core, kmod-nft-nat, libc, nftables-json, resolveip, ucode, ucode-mod-fs, ucode-mod-ubus, ucode-mod-uci
+Provides: pbr-any
+Source: feeds/packages/net/pbr
+License: AGPL-3.0-or-later
+Section: net
+URL: https://github.com/mossdef-org/pbr/
+Maintainer: Stan Grishin <stangri@melmac.ca>, Erik Conijn <egc112@msn.com>
+Architecture: all
+Installed-Size: 257527
+Description: This service enables policy-based routing for WAN interfaces and various VPN tunnels. This version supports OpenWrt (23.05 and newer) with firewall4/nft.
+
+Package: postfix
+Version: 3.8.2-r3
+Depends: libc, libopenldap, libopenssl3, libpcre2, libsasl2, libsqlite3-0, tinycdb1
+Provides: postfix-any
+Source: feeds/packages/mail/postfix
+License: IPL-1.0
+Section: mail
+URL: https://www.postfix.org/
+CPE-ID: cpe:/a:postfix:postfix
+Maintainer: Denis Shulyaka <Shulyaka@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 10249748
+Description: Postfix is Wietse Venema's mailer that started life as an alternative to the widely-used Sendmail program. Postfix attempts to be fast, easy to administer, and secure, while at the same time being sendmail compatible enough to not upset existing users. Thus, the outside has a sendmail-ish flavor, but the inside is completely different.
+
+Package: python3
+Version: 3.14.11-r1
+Depends: libc, python3-asyncio, python3-codecs, python3-ctypes, python3-dbm, python3-decimal, python3-light, python3-logging, python3-lzma, python3-multiprocessing, python3-ncurses, python3-openssl, python3-pydoc, python3-readline, python3-sqlite3, python3-unittest, python3-urllib, python3-uuid, python3-xml
+Provides: python3-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 1
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package installs almost all parts of the standard Python installation.
+
+Package: python3-asyncio
+Version: 3.14.11-r1
+Depends: libc, python3-light
+Provides: python3-asyncio-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 701603
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the asyncio module.
+
+Package: python3-base
+Version: 3.14.11-r1
+Depends: libc, libpython3-3.14
+Provides: python3-base-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 947036
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains only the interpreter and the bare minimum for the interpreter to start.
+
+Package: python3-certifi
+Version: 2026.10.19-r1
+Depends: libc, python3-light, python3-urllib
+Provides: python3-certifi-any
+Source: feeds/packages/lang/python/python-certifi
+License: MPL-2.0
+Section: lang
+URL: https://github.com/certifi/python-certifi
+CPE-ID: cpe:/a:certifi:certifi
+Maintainer: Eneas U de Queiroz <cotequeiroz@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 250033
+Description: Certifi provides Mozilla's carefully curated collection of Root Certificates for validating the trustworthiness of SSL certificates while verifying the identity of TLS hosts.
+
+Package: python3-charset-normalizer
+Version: 3.5.3-r1
+Depends: libc, python3-codecs, python3-light, python3-logging
+Provides: python3-charset-normalizer-any
+Source: feeds/packages/lang/python/python-charset-normalizer
+License: MIT
+Section: lang
+URL: https://github.com/jawah/charset_normalizer
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 260196
+Description: A library that helps you read text from an unknown charset encoding. Motivated by chardet, I'm trying to resolve the issue by taking a new approach. All IANA character set names for which the Python core library provides codecs are supported.
+
+Package: python3-codecs
+Version: 3.14.11-r1
+Depends: libc, python3-light
+Provides: python3-codecs-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 1545399
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains codecs and Unicode support.
+
+Package: python3-ctypes
+Version: 3.14.11-r1
+Depends: libc, libffi, python3-light
+Provides: python3-ctypes-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 262492
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the ctypes module.
+
+Package: python3-dbm
+Version: 3.14.11-r1
+Depends: libc, libgdbm, python3-light
+Provides: python3-dbm-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 67493
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the dbm module.
+
+Package: python3-decimal
+Version: 3.14.11-r1
+Depends: libc, python3-light
+Provides: python3-decimal-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 359569
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the decimal module.
+
+Package: python3-idna
+Version: 3.21-r1
+Depends: libc, python3-codecs, python3-light
+Provides: python3-idna-any
+Source: feeds/packages/lang/python/python-idna
+License: BSD-3-Clause
+Section: lang
+URL: https://github.com/kjd/idna
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 195644
+Description: A library to support the Internationalised Domain Names in Applications (IDNA) protocol as specified in RFC 5891. This version of the protocol is often referred to as "IDNA2008" and can produce different results from the earlier standard from 2003.
+
+Package: python3-light
+Version: 3.14.11-r1
+Depends: libbz2-1.0, libc, libzstd, python3-base, zlib
+Provides: python3-light-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 8539668
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package installs the base interpreter package and contains the most commonly used parts of the standard library.
+
+Package: python3-logging
+Version: 3.14.11-r1
+Depends: libc, python3-light
+Provides: python3-logging-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 212689
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the logging module.
+
+Package: python3-lzma
+Version: 3.14.11-r1
+Depends: libc, liblzma, python3-light
+Provides: python3-lzma-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 50462
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the lzma module.
+
+Package: python3-multiprocessing
+Version: 3.14.11-r1
+Depends: libc, python3-light
+Provides: python3-multiprocessing-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 444986
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the multiprocessing module.
+
+Package: python3-ncurses
+Version: 3.14.11-r1
+Depends: libc, libncursesw6, python3-light
+Provides: python3-ncurses-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 199609
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the ncurses module.
+
+Package: python3-openssl
+Version: 3.14.11-r1
+Depends: ca-certs, libc, libopenssl3, python3-light
+Provides: python3-openssl-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 259809
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the ssl module.
+
+Package: python3-pydoc
+Version: 3.14.11-r1
+Depends: libc, python3-light
+Provides: python3-pydoc-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 884238
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the pydoc module.
+
+Package: python3-readline
+Version: 3.14.11-r1
+Depends: libc, libreadline8, python3-light
+Provides: python3-readline-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 37917
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the readline module.
+
+Package: python3-requests
+Version: 2.34.2-r2
+Depends: libc, python3-certifi, python3-charset-normalizer, python3-idna, python3-light, python3-urllib3
+Provides: python3-requests-any
+Source: feeds/packages/lang/python/python-requests
+License: Apache-2.0
+Section: lang
+URL: https://requests.readthedocs.io
+CPE-ID: cpe:/a:python:requests
+Maintainer: Josef Schlehofer <pepe.schlehofer@gmail.com>, Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 300058
+Description: Requests is the only Non-GMO HTTP library for Python, safe for human consumption
+
+Package: python3-sqlite3
+Version: 3.14.11-r1
+Depends: libc, libsqlite3-0, python3-light
+Provides: python3-sqlite3-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 148938
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the sqlite3 module.
+
+Package: python3-unittest
+Version: 3.14.11-r1
+Depends: libc, python3-light
+Provides: python3-unittest-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 326766
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the unittest module.
+
+Package: python3-urllib
+Version: 3.14.11-r1
+Depends: libc, python3-light
+Provides: python3-urllib-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 646109
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the URL handling modules.
+
+Package: python3-urllib3
+Version: 2.7.0-r1
+Depends: libc, python3
+Provides: python3-urllib3-any
+Source: feeds/packages/lang/python/python-urllib3
+License: MIT
+Section: lang
+URL: https://urllib3.readthedocs.io/
+CPE-ID: cpe:/a:python:urllib3
+Maintainer: Josef Schlehofer <pepe.schlehofer@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 553585
+Description: HTTP library with thread-safe connection pooling, file post, and more.
+
+Package: python3-uuid
+Version: 3.14.11-r1
+Depends: libc, libuuid1, python3-light
+Provides: python3-uuid-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 45621
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the uuid module.
+
+Package: python3-xml
+Version: 3.14.11-r1
+Depends: libc, python3-light, python3-urllib
+Provides: python3-xml-any
+Source: feeds/packages/lang/python/python3
+License: Python-2.0.1 0BSD
+Section: lang
+URL: https://www.python.org/
+CPE-ID: cpe:/a:python:python
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 815562
+Description: Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes. It supports multiple programming paradigms beyond object-oriented programming, such as procedural and functional programming. Python combines remarkable power with very clear syntax. It has interfaces to many system calls and libraries, as well as to various window systems, and is extensible in C or C++. It is also usable as an extension language for applications that need a programmable interface. Finally, Python is portable: it runs on many Unix variants including Linux and macOS, and on Windows. This package contains the XML modules.
+
+Package: qrencode
+Version: 4.1.1-r2
+Depends: libc, libqrencode
+Provides: qrencode-any
+Source: feeds/packages/libs/qrencode
+License: LGPL-2.1-or-later
+Section: utils
+URL: https://fukuchi.org/works/qrencode/
+CPE-ID: cpe:/a:qrencode_project:qrencode
+Maintainer: Jonathan Bennett <JBennett@incomsystems.biz>
+Architecture: aarch64_cortex-a53
+Installed-Size: 28734
+Description: Qrencode is a C program for encoding data in a QR Code symbol, a kind of 2D symbology that can be scanned by handy terminals such as a mobile phone with CCD. The capacity of QR Code is up to 7000 digits or 4000 characters, and is highly robust.
+
+Package: rrdtool1
+Version: 1.0.50-r7
+Depends: libc, librrd1
+Provides: rrdtool1-any
+Source: feeds/packages/utils/rrdtool1
+License: GPL-2.0-or-later
+Section: utils
+URL: https://oss.oetiker.ch/rrdtool/
+CPE-ID: cpe:/a:rrdtool_project:rrdtool
+Architecture: aarch64_cortex-a53
+Installed-Size: 28743
+Description: RRD is the Acronym for Round Robin Database. RRD is a system to store and display time-series data (i.e. network bandwidth, machine-room temperature, server load average). It stores the data in a very compact way that will not expand over time, and it presents useful graphs by processing the data to enforce a certain data density. It can be used either via simple wrapper scripts (from shell or Perl) or via frontends that poll network devices and put friendly user interface on it. This is version 1.0.x with cgilib-0.4, gd1.3 and libpng-1.0.9 linked into librrd.so. The library is much smaller compared to the 1.2.x version with separate dynamic linked libraries. This package contains command line tools used to manage RRDs.
+
+Package: sed
+Version: 4.10-r1
+Depends: libc
+Provides: sed-any
+Source: feeds/packages/utils/sed
+License: GPL-3.0-or-later
+Section: utils
+URL: https://www.gnu.org/software/sed/
+CPE-ID: cpe:/a:gnu:sed
+Maintainer: Russell Senior <russell@personaltelco.net>
+Architecture: aarch64_cortex-a53
+Installed-Size: 164259
+Description: sed (stream editor) is a non-interactive command-line text editor. sed is commonly used to filter text, i.e., it takes text input, performs some operation (or set of operations) on it, and outputs the modified text. sed is typically used for extracting part of a file using pattern matching or substituting multiple occurrences of a string within a file.
+
+Package: smcroute
+Version: 2.5.6-r1
+Depends: libc
+Provides: smcroute-any
+Source: feeds/packages/net/smcroute
+License: GPL-2.0-or-later
+Section: net
+URL: https://troglobit.com/projects/smcroute/
+CPE-ID: cpe:/a:troglobit:smcroute
+Maintainer: Moritz Warning <moritzwarning@web.de>
+Architecture: aarch64_cortex-a53
+Installed-Size: 86481
+Description: SMCRoute is a command line tool to manipulate the multicast routes of the Linux kernel.
+
+Package: sqm-scripts
+Version: 1.8.0-r1
+Depends: ip, kmod-ifb, kmod-sched-cake, libc, nftables, tc
+Provides: sqm-scripts-any
+Source: feeds/packages/net/sqm-scripts
+License: GPL-2.0-only
+Section: net
+Maintainer: Toke Høiland-Jørgensen <toke@toke.dk>
+Architecture: all
+Installed-Size: 67157
+Description: A set of scripts that does simple SQM configuration.
+
+Package: telnet-bsd
+Version: 1.2-r1
+Depends: libc, libncurses6
+Provides: telnet-bsd-any
+Source: feeds/packages/net/telnet-bsd
+License: BSD-3-Clause
+Section: net
+URL: https://www.openbsd.org/
+Maintainer: Paul Spooren <mail@aparcar.org>
+Architecture: aarch64_cortex-a53
+Installed-Size: 88337
+Description: Telnet client ported from OpenBSD
+
+Package: tinycdb1
+Version: 0.78-r4
+Depends: libc
+Provides: tinycdb, tinycdb-any
+Source: feeds/packages/libs/tinycdb
+License: NLPL
+Section: libs
+URL: https://www.corpit.ru/mjt/tinycdb.html
+ABIVersion: 1
+Maintainer: Denis Shulyaka <Shulyaka@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 16407
+Description: TinyCDB is a very fast and simple package for creating and reading constant data bases
+
+Package: usbids
+Version: 0.414-r1
+Depends: libc
+Provides: usbids-any
+Source: feeds/packages/utils/hwdata
+License: GPL-2.0-or-later
+Section: utils
+URL: https://github.com/vcrhonek/hwdata
+Maintainer: Alexandru Ardelean <ardeleanalex@gmail.com>
+Architecture: aarch64_cortex-a53
+Installed-Size: 730671
+Description: USB ID list
+
+Package: usbutils
+Version: 020-r1
+Depends: libc, libudev, libusb-1.0-0, usbids
+Provides: usbutils-any
+Source: feeds/packages/utils/usbutils
+License: GPL-2.0-only
+Section: utils
+URL: http://www.linux-usb.org/
+Maintainer: Felix Fietkau <nbd@nbd.name>
+Architecture: aarch64_cortex-a53
+Installed-Size: 184490
+Description: USB devices listing utilities
+
+Package: zoneinfo-core
+Version: 2026f-r1
+Depends: libc
+Provides: zoneinfo-core-any
+Source: feeds/packages/utils/zoneinfo
+License: Unlicense
+Section: utils
+Maintainer: Vladimir Ulrich <admin@evl.su>
+Architecture: aarch64_cortex-a53
+Installed-Size: 56568
+Description: Zone Information (core)
+
+Package: zoneinfo-europe
+Version: 2026f-r1
+Depends: libc, zoneinfo-core
+Provides: zoneinfo-europe-any
+Source: feeds/packages/utils/zoneinfo
+License: Unlicense
+Section: utils
+Maintainer: Vladimir Ulrich <admin@evl.su>
+Architecture: aarch64_cortex-a53
+Installed-Size: 159393
+Description: Zone Information (Europe)
+
